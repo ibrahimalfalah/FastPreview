@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../dist/output.css" />
+</head>
+
+<body>
+    <main class="m-8">
+        <section>
+
+            <h2 class="text-2xl font-bold text-gray-800 dark:text-white mb-4 text-center">
+                حاسبة نقاط الترقية
+            </h2>
+            <p class="text-gray-600 dark:text-gray-400 text-center mb-4">المتوافقة مع معايير الترقيات</p>
+        </section>
+        <section>
+            <div class="bg-info-50 rounded-lg p-4">
+                <a href="#"
+                    class="flex items-center gap-2 justify-center  hover:scale-105 hover:text-info-700 transition-all duration-300">
+                    <span class=" text-info-600 font-medium">اضغط هنا لتحميل ملف المعايير الرسمي (PDF)</span>
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-file-text w-5 h-5 text-info-600 ">
+                        <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path>
+                        <path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+                        <path d="M10 9H8"></path>
+                        <path d="M16 13H8"></path>
+                        <path d="M16 17H8"></path>
+                    </svg>
+                </a>
+            </div>
+        </section>
+        <!-- المعيار الأول -->
+        <section>
+            <div class=" py-4">
+                <div class="bg-linear-to-r from-info-500 to-info-500 text-white p-5 rounded-t-xl shadow-md">
+                    <h2 class="font-medium text-center text-lg">المعيار الأول (تقييم الأداء
+                        الوظيفي)</h2>
+                </div>
+                <div class="border-2 border-info-200 rounded-b-xl p-6 bg-linear-to-br from-white to-info-50/30">
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center py-3">
+                            <label class="text-gray-800 font-bold text-base">تقييم الأداء الوظيفي (آخر سنة):</label>
+                            <div class="relative w-64">
+                                <select id="performance-evaluation"
+                                    class="w-full px-4 py-3 border-2 border-info-200 rounded-xl focus:border-info-500  focus:ring-info-200 focus:outline-none font-medium text-gray-700 text-base shadow-sm hover:border-info-300 transition-colors appearance-none bg-white pr-10">
+                                    <option value="">-- اختر التقييم --</option>
+                                    <option value="5">ممتاز (5)</option>
+                                    <option value="4">جيد جداً (4)</option>
+                                    <option value="3">جيد (3)</option>
+                                </select>
+                                <span
+                                    class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3 text-info-500">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 20 20"
+                                        fill="currentColor">
+                                        <path fill-rule="evenodd"
+                                            d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06l-4.24 4.25a.75.75 0 01-1.06 0L5.21 8.29a.75.75 0 01.02-1.08z"
+                                            clip-rule="evenodd" />
+                                    </svg>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <!-- المعيار الثاني -->
+        <section>
+            <div class=" py-4">
+                <div class="bg-linear-to-r from-info-500 to-info-500 text-white p-5 rounded-t-xl shadow-md">
+                    <h2 class="font-medium text-center text-lg">المعيار الثاني (برامج التطوير والتدريب)</h2>
+                </div>
+                <div class="border-2 border-info-200 rounded-b-xl p-6 bg-linear-to-br from-white to-info-50/30">
+                    <div class="space-y-3">
+                        <!-- المعيار الفرعي 1 -->
+                        <div
+                            class="flex justify-between items-center py-3 border border-info-200 p-4 rounded-lg md:flex-row flex-col md:gap-0 gap-2">
+                            <div class="flex items-center gap-2">
+                                <label class="text-gray-800 font-bold text-base ">برامج التعلم الذاتي الموجهة (إثرائي)
+                                    بحد
+                                    اقصى 20 برنامج في السنة لكل مرشح
+                                </label>
+                                <div class="bg-info-100 rounded-lg px-2 py-1">
+                                    <span class="text-info-700 text-sm ">
+                                        1%
+                                    </span>
+                                </div>
+                            </div>
+                            <input id="training-self-learning" min="0" type="number"
+                                class=" px-4 py-3 border-2 border-info-200 rounded-xl focus:border-info-500  focus:ring-info-200 focus:outline-none font-medium text-gray-700 text-base shadow-sm hover:border-info-300 transition-colors appearance-none bg-white pr-10"
+                                placeholder="0">
+                        </div>
+                        <!-- المعيار الفرعي 2 -->
+                        <div
+                            class="flex justify-between items-center py-3 border border-info-200 p-4 rounded-lg md:flex-row flex-col md:gap-0 gap-2">
+                            <div class="flex items-center gap-2">
+                                <label class="text-gray-800 font-bold text-base ">البرامج المعتمدة من الإدارة العامة
+                                    لتطوير الموارد البشرية (بحد أقصى يتم احتساب برنامجين في السنة لكل مرشح)
+                                </label>
+                                <div class="bg-info-100 rounded-lg px-2 py-1">
+                                    <span class="text-info-700 text-sm ">
+                                        30%
+                                    </span>
+                                </div>
+                            </div>
+                            <input id="training-hr-approved" min="0" type="number"
+                                class=" px-4 py-3 border-2 border-info-200 rounded-xl focus:border-info-500  focus:ring-info-200 focus:outline-none font-medium text-gray-700 text-base shadow-sm hover:border-info-300 transition-colors appearance-none bg-white pr-10"
+                                placeholder="0">
+                        </div>
+                        <!-- المعيار الفرعي 3 -->
+                        <div
+                            class="flex justify-between items-center py-3 border border-info-200 p-4 rounded-lg md:flex-row flex-col md:gap-0 gap-2">
+                            <div class="flex items-center gap-2">
+                                <label class="text-gray-800 font-bold text-base ">
+                                    برنامج تدريبي من معهد الإدارة العامة (بحد أقصى يتم احتساب برنامجين في السنة لكل
+                                    مرشح)
+                                </label>
+                                <div class="bg-info-100 rounded-lg px-2 py-1">
+                                    <span class="text-info-700 text-sm ">
+                                        30%
+                                    </span>
+                                </div>
+                            </div>
+                            <input id="training-ipa" min="0" type="number"
+                                class=" px-4 py-3 border-2 border-info-200 rounded-xl focus:border-info-500  focus:ring-info-200 focus:outline-none font-medium text-gray-700 text-base shadow-sm hover:border-info-300 transition-colors appearance-none bg-white pr-10"
+                                placeholder="0">
+                        </div>
+                        <!-- المعيار الفرعي 4 -->
+                        <div
+                            class="flex justify-between items-center py-3 border border-info-200 p-4 rounded-lg md:flex-row flex-col md:gap-0 gap-2">
+                            <div class="flex items-center gap-2">
+                                <label class="text-gray-800 font-bold text-base ">
+                                    برنامج تدريبي من عمادة التطوير والجودة (بحد اقصى 20 برنامج في السنة لكل مرشح)
+                                </label>
+                                <div class="bg-info-100 rounded-lg px-2 py-1">
+                                    <span class="text-info-700 text-sm ">
+                                        1%
+                                    </span>
+                                </div>
+                            </div>
+                            <input id="training-quality-deanery" min="0" type="number"
+                                class=" px-4 py-3 border-2 border-info-200 rounded-xl focus:border-info-500  focus:ring-info-200 focus:outline-none font-medium text-gray-700 text-base shadow-sm hover:border-info-300 transition-colors appearance-none bg-white pr-10"
+                                placeholder="0">
+                        </div>
+                        <!-- المعيار الفرعي 5 -->
+                        <div
+                            class="flex justify-between items-center py-3 border border-info-200 p-4 rounded-lg md:flex-row flex-col md:gap-0 gap-2">
+                            <div class="flex items-center gap-2">
+                                <label class="text-gray-800 font-bold text-base ">
+                                    برامج اعتماد منتهية باختبار (دولي) </label>
+                                <div class="bg-info-100 rounded-lg px-2 py-1">
+                                    <span class="text-info-700 text-sm ">
+                                        80%
+                                    </span>
+                                </div>
+                            </div>
+                            <input id="training-international-cert" min="0" type="number"
+                                class=" px-4 py-3 border-2 border-info-200 rounded-xl focus:border-info-500  focus:ring-info-200 focus:outline-none font-medium text-gray-700 text-base shadow-sm hover:border-info-300 transition-colors appearance-none bg-white pr-10"
+                                placeholder="0">
+                        </div>
+                        <!-- المعيار الفرعي 6 -->
+                        <div
+                            class="flex justify-between items-center py-3 border border-info-200 p-4 rounded-lg md:flex-row flex-col md:gap-0 gap-2">
+                            <div class="flex items-center gap-2">
+                                <label class="text-gray-800 font-bold text-base ">
+                                    برامج اعتماد منتهية باختبار (حكومي) </label>
+                                <div class="bg-info-100 rounded-lg px-2 py-1">
+                                    <span class="text-info-700 text-sm ">
+                                        60%
+                                    </span>
+                                </div>
+                            </div>
+                            <input id="training-government-cert" min="0" type="number"
+                                class=" px-4 py-3 border-2 border-info-200 rounded-xl focus:border-info-500  focus:ring-info-200 focus:outline-none font-medium text-gray-700 text-base shadow-sm hover:border-info-300 transition-colors appearance-none bg-white pr-10"
+                                placeholder="0">
+                        </div>
+                        <!-- المعيار الفرعي 7 -->
+                        <div
+                            class="flex justify-between items-center py-3 border border-info-200 p-4 rounded-lg md:flex-row flex-col md:gap-0 gap-2">
+                            <div class="flex   items-center gap-2">
+                                <label class="text-gray-800 font-bold text-base ">
+                                    برامج اعتماد منتهية باختبار (خاص) </label>
+                                <div class="bg-info-100 rounded-lg px-2 py-1">
+                                    <span class="text-info-700 text-sm ">
+                                        40%
+                                    </span>
+                                </div>
+                            </div>
+                            <input id="training-private-cert" min="0" type="number"
+                                class=" px-4 py-3 border-2 border-info-200 rounded-xl focus:border-info-500  focus:ring-info-200 focus:outline-none font-medium text-gray-700 text-base shadow-sm hover:border-info-300 transition-colors appearance-none bg-white pr-10"
+                                placeholder="0">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+        <!-- المعيار الثالث -->
+        <section>
+            <div class=" py-4">
+                <div class="bg-linear-to-r from-info-500 to-info-500 text-white p-5 rounded-t-xl shadow-md">
+                    <h2 class="font-medium text-center text-lg">المعيار الثالث (الإختبار)</h2>
+                </div>
+                <div class="border-2 border-info-200 rounded-b-xl p-6 bg-linear-to-br from-white to-info-50/30">
+                    <div class="flex justify-between items-center py-2">
+                        <label class="text-gray-800 font-bold text-base">إختبار القدرة
+                            المعرفية</label>
+                        <input id="test-cognitive-ability" type="number" min="0" max="100" placeholder="0" value=""
+                            class="px-4 py-3 border-2 border-info-200 rounded-xl focus:border-info-500 focus:ring-info-200 focus:outline-none font-medium text-gray-700 text-base shadow-sm hover:border-info-300 transition-colors appearance-none bg-white pr-10">
+                    </div>
+                    <div
+                        class="bg-linear-to-r from-info-50 to-info-50 border-2 border-info-200 rounded-xl p-5 mt-4 text-right shadow-sm">
+                        <h3 class="font-bold text-info-900 mb-3 text-base">📘 آلية الاختبار:</h3>
+                        <ul class="text-sm text-info-800 space-y-2.5 font-medium">
+                            <li class="mr-4">• صلاحية
+                                الاختبار للمرشح لأغراض الترقية (24) شهرًا من تاريخ نتيجة الاختبار.</li>
+                            <li class="mr-4">• يحق
+                                للمرشح إجراء أكثر من اختبار في المرتبة الحالية وتؤخذ الدرجة الأعلى للمرشح على ألا تكون
+                                قد مضت على نتيجة الاختبار أكثر من 24شهرًا.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- النتيجة -->
+        <section>
+            <div class="px-6 py-4">
+                <div class="bg-main-50  border-2 border-main-600 rounded-2xl p-8 relative shadow-lg">
+                    <div
+                        class="absolute -top-5 right-8 bg-linear-to-r from-main-500 to-main-700 text-white px-8 py-3 rounded-full shadow-lg">
+                        <span class="text-base font-medium">النتيجة (تُحسب
+                            تلقائيًا)</span>
+                    </div>
+                    <div class="text-center mt-4 mb-8 text-main-600">
+                        <div class="text-xl  font-bold ">
+                            المجموع: <span id="total-score">0</span> / 100
+                        </div>
+                    </div>
+
+                    <div class="space-y-4 mb-6">
+                        <div
+                            class="flex justify-between items-center bg-main-100 border-r-4 border-main-600 px-4 py-3 rounded-lg shadow-sm font-medium">
+                            الأداء الوظيفي
+                            (30%):<span id="performance-score" class="font-bold text-main-600 text-lg">0</span></div>
+                    </div>
+                    <div class="space-y-4 mb-6">
+                        <div
+                            class="flex justify-between items-center bg-main-100 border-r-4 border-main-600 px-4 py-3 rounded-lg shadow-sm font-medium">
+                            التدريب و التطوير
+                            (30%):<span id="training-score" class="font-bold text-main-600 text-lg">0</span></div>
+                    </div>
+                    <div class="space-y-4 mb-6">
+                        <div
+                            class="flex justify-between items-center bg-main-100 border-r-4 border-main-600 px-4 py-3 rounded-lg shadow-sm font-medium">
+                            الإختبار
+                            (40%):<span id="test-score" class="font-bold text-main-600 text-lg">0</span></div>
+                    </div>
+                    <div
+                        class="bg-linear-to-r from-info-500 to-info-300 border-2 border-info-300 rounded-xl p-5 shadow-md">
+                        <p
+                            class="text-center text-white font-semibold text-base flex items-center justify-center gap-2">
+                            <span class="text-2xl">🤲</span><span>"اسأل الله لكم
+                                التوفيق والسداد، وأن يكتب لكم الترقية المباركة والرزق الواسع عاجلاً غير أجل"</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ملاحظات -->
+        <section>
+            <div class="px-6 py-4">
+                <div class="bg-warning-50 border-2 border-warning-300 rounded-xl p-6 shadow-md">
+                    <h3
+                        class="font-bold text-warning-900 mb-4 text-center text-lg flex items-center justify-center gap-2">
+                        <span>عند تساوي النقاط بين
+                            المرشحين للترقية</span>📋
+                    </h3>
+                    <p class="text-warning-800 text-sm mb-4 text-right font-semibold">تتم المفاضلة من خلال العناصر
+                        المرجحة وفق الترتيب التالي:</p>
+                    <ol class="text-warning-900 text-sm space-y-2.5 list-decimal list-inside font-medium">
+                        <li class="text-right bg-white/80 p-2 rounded-lg">اختبار المفاضلة بين
+                            المرشحين (القدرة المعرفية)</li>
+                        <li class="text-right bg-white/80 p-2 rounded-lg">الأقدمية في تاريخ
+                            التعيين.</li>
+                        <li class="text-right bg-white/80 p-2 rounded-lg">تقييم الأداء الوظيفي.
+                        </li>
+                        <li class="text-right bg-white/80 p-2 rounded-lg">الأعلى في المؤهل.</li>
+                        <li class="text-right bg-white/80 p-2 rounded-lg">الأقدمية على السلم
+                            العام.</li>
+                        <li class="text-right bg-white/80 p-2 rounded-lg">الأقدمية في المرتبة
+                            الحالية.</li>
+                        <li class="text-right bg-white/80 p-2 rounded-lg">الأقدمية في تاريخ الحصول
+                            على المؤهل.</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- اخلاء مسؤولية -->
+        <section>
+            <div class="px-6 py-4 pb-6">
+                <div class="bg-red-50 border-2 border-red-300 rounded-xl p-5 shadow-md">
+                    <h3 class="font-bold text-red-900 mb-3 text-center text-lg flex items-center justify-center gap-2">
+                        <span>إخلاء مسؤولية</span>
+                        <span class="text-xl">⚠️</span>
+                    </h3>
+                    <p class="text-red-700 text-sm leading-relaxed text-center font-medium mb-3">
+                        هذه الأداة مصممة للمحاكاة التقريبية والاستخدام الشخصي فقط. ليست وثيقة رسمية
+
+                        الإدارة العامة للموارد البشرية والإدارة العامة للتحول الرقمي يخليان مسؤوليتهما الكاملة عن أي خطأ
+                        في النتائج أو البيانات. لا يُعتد بمخرجات هذه الأداة في أي نزاع إداري أو قانوني ولا تُلزم الجهات
+                        المختصة بأي استحقاق.
+
+                        المرجع الوحيد الملزم هو ما يصدر عن وكالة الجامعة – الإدارة العامة للموارد البشرية وفق اللوائح
+                        المعتمدة. يُنصح بمراجعة الجهات المختصة للحصول على المعلومات الرسمية..
+                    </p>
+                    <p class="text-red-700 text-sm text-center font-bold bg-white/60 py-2 px-4 rounded-lg">
+                        باستخدامك لهذه الأداة فإنك توافق على ما ورد أعلاه
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // حساب المعيار الأول
+        const performanceSelect = document.getElementById('performance-evaluation');
+        const performanceScoreEl = document.getElementById('performance-score');
+        const trainingScoreEl = document.getElementById('training-score');
+        const testScoreEl = document.getElementById('test-score');
+        const totalScoreEl = document.getElementById('total-score');
+
+        function updateTotalScore() {
+            const performance = parseFloat(performanceScoreEl.textContent) || 0;
+            const training = parseFloat(trainingScoreEl.textContent) || 0;
+            const test = parseFloat(testScoreEl.textContent) || 0;
+            const total = performance + training + test;
+            totalScoreEl.textContent = total;
+        }
+
+        function updatePerformanceScore() {
+            let score = 0;
+            switch (performanceSelect.value) {
+                case '5':
+                    score = 100 * 0.30;
+                    break;
+                case '4':
+                    score = 80 * 0.30;
+                    break;
+                case '3':
+                    score = 60 * 0.30;
+                    break;
+                default:
+                    score = 0;
+            }
+            performanceScoreEl.textContent = score;
+            updateTotalScore();
+        }
+
+        if (performanceSelect) {
+            performanceSelect.addEventListener('change', updatePerformanceScore);
+        }
+
+        // حساب المعيار الثاني
+        const trainingInputs = {
+            'training-self-learning': 1,
+            'training-hr-approved': 30,
+            'training-ipa': 30,
+            'training-quality-deanery': 1,
+            'training-international-cert': 80,
+            'training-government-cert': 60,
+            'training-private-cert': 40
+        };
+
+        function updateTrainingScore() {
+            let total = 0;
+
+            for (const [inputId, percentage] of Object.entries(trainingInputs)) {
+                const input = document.getElementById(inputId);
+                if (input) {
+                    let value = parseFloat(input.value);
+
+                    // السماح فقط بالأرقام الصحيحة الموجبة
+                    if (isNaN(value) || value <= 0) {
+                        input.value = '';
+                        continue;
+                    }
+
+                    value = Math.floor(value); // إزالة الجزء العشري
+                    input.value = value;       // إعادة عرض القيمة الصحيحة في الحقل
+
+                    total += value * percentage * 0.30;
+                }
+            }
+
+            if (total > 30) {
+                total = 30;
+            }
+
+            trainingScoreEl.textContent = total;
+            updateTotalScore();
+        }
+
+        for (const inputId of Object.keys(trainingInputs)) {
+            const input = document.getElementById(inputId);
+            if (input) {
+                input.addEventListener('input', updateTrainingScore);
+                input.addEventListener('change', updateTrainingScore);
+            }
+        }
+
+        // حساب المعيار الثالث
+        const testInput = document.getElementById('test-cognitive-ability');
+
+        function updateTestScore() {
+            let value = parseFloat(testInput.value);
+            let score = 0;
+
+            if (isNaN(value) || value < 0) {
+                testInput.value = '';
+                value = NaN;
+            } else {
+                if (value > 100) {
+                    value = 100;
+                }
+                value = Math.floor(value);
+                testInput.value = value;
+            }
+
+            if (!isNaN(value) && value >= 50) {
+                score = value * 0.40;
+            } else {
+                score = 0;
+            }
+
+            testScoreEl.textContent = score;
+            updateTotalScore();
+        }
+
+        if (testInput) {
+            testInput.addEventListener('input', updateTestScore);
+            testInput.addEventListener('change', updateTestScore);
+        }
+    </script>
+</body>
+
+</html>
